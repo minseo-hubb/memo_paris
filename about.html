@@ -9,11 +9,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --fg:#0d0c0b;
-  --fg-soft:rgba(13,12,11,.64);
-  --fg-faint:rgba(13,12,11,.42);
-  --shade:#f2f0ec;
-  --rule:rgba(13,12,11,.16);
+  --fg:#ece5d8;
+  --fg-soft:rgba(236,229,216,.64);
+  --fg-faint:rgba(236,229,216,.42);
+  --shade:#0e0d0b;
+  --rule:rgba(236,229,216,.16);
   --ease:cubic-bezier(.22,.61,.36,1);
   --pill-bg:#0a0908;
   --pill-fg:#ffffff;
@@ -40,11 +40,11 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 .veil{
   position:absolute; inset:0; pointer-events:none;
   background:
-    linear-gradient(to bottom, rgba(242,240,236,.62) 0%, rgba(242,240,236,.12) 22%, rgba(242,240,236,.12) 78%, rgba(242,240,236,.66) 100%),
-    radial-gradient(100% 80% at 50% 48%, rgba(242,240,236,0) 0%, rgba(242,240,236,.34) 100%),
-    rgba(242,240,236,.20);
+    linear-gradient(to bottom, rgba(14,13,11,.62) 0%, rgba(14,13,11,.12) 22%, rgba(14,13,11,.12) 78%, rgba(14,13,11,.66) 100%),
+    radial-gradient(100% 80% at 50% 48%, rgba(14,13,11,0) 0%, rgba(14,13,11,.34) 100%),
+    rgba(14,13,11,.20);
 }
-.wash{ position:absolute; inset:0; pointer-events:none; opacity:0; background:rgba(242,240,236,.42); }
+.wash{ position:absolute; inset:0; pointer-events:none; opacity:0; background:rgba(14,13,11,.42); }
 .grain{
   position:absolute; inset:-50%; opacity:.13; mix-blend-mode:multiply; pointer-events:none;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/></filter><rect width='140' height='140' filter='url(%23n)' opacity='.5'/></svg>");
@@ -69,7 +69,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   position:fixed; left:0; right:0; top:0; z-index:40;
   display:flex; align-items:center; justify-content:space-between; gap:12px;
   padding:max(14px, calc(env(safe-area-inset-top, 0px) + 12px)) var(--gutter) 14px;
-  background:linear-gradient(to bottom, rgba(242,240,236,.94) 0%, rgba(242,240,236,.78) 72%, rgba(242,240,236,0) 100%);
+  background:linear-gradient(to bottom, rgba(14,13,11,.94) 0%, rgba(14,13,11,.78) 72%, rgba(14,13,11,0) 100%);
 }
 .links{ display:flex; align-items:center; gap:clamp(14px, 2.4vw, 32px); }
 .links a, .mark{
@@ -90,7 +90,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   color:var(--fg); text-decoration:none;
   transition:background .3s var(--ease);
 }
-.tool:hover, .tool:focus-visible{ background:rgba(13,12,11,.07); }
+.tool:hover, .tool:focus-visible{ background:rgba(236,229,216,.07); }
 .tool:focus-visible{ outline:2px solid var(--fg); outline-offset:2px; }
 .tool svg{ width:20px; height:20px; }
 .tool.burger{ display:none; }
@@ -112,7 +112,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
 /* ---------- Overlays: mobile menu + search ---------- */
 .overlay{
   position:fixed; inset:0; z-index:60;
-  background:rgba(242,240,236,.86);
+  background:rgba(14,13,11,.86);
   -webkit-backdrop-filter:blur(18px); backdrop-filter:blur(18px);
   opacity:0; visibility:hidden; transition:opacity .45s var(--ease), visibility .45s;
   padding:max(18px, calc(env(safe-area-inset-top, 0px) + 14px)) var(--gutter) 40px;
@@ -173,7 +173,7 @@ button{ font:inherit; color:inherit; background:none; border:0; cursor:pointer; 
   color:rgba(255,255,255,.86);
   font-size:12.5px; line-height:1.55; letter-spacing:.05em;
 }
-.block.light{ color:rgba(13,12,11,.55); }
+.block.light{ color:rgba(236,229,216,.55); }
 .block .cap{
   position:absolute; left:clamp(16px,2vw,28px); bottom:clamp(14px,1.8vw,24px);
   font-size:clamp(15px,1.3vw,19px); letter-spacing:-.01em; text-align:left;
@@ -265,9 +265,9 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
 @media (max-width:900px){
   .veil{
     background:
-      linear-gradient(to bottom, rgba(242,240,236,.72) 0%, rgba(242,240,236,.18) 24%, rgba(242,240,236,.18) 76%, rgba(242,240,236,.74) 100%),
-      radial-gradient(100% 80% at 50% 48%, rgba(242,240,236,0) 0%, rgba(242,240,236,.40) 100%),
-      rgba(242,240,236,.24);
+      linear-gradient(to bottom, rgba(14,13,11,.72) 0%, rgba(14,13,11,.18) 24%, rgba(14,13,11,.18) 76%, rgba(14,13,11,.74) 100%),
+      radial-gradient(100% 80% at 50% 48%, rgba(14,13,11,0) 0%, rgba(14,13,11,.40) 100%),
+      rgba(14,13,11,.24);
   }
   .lead{ grid-template-columns:1fr; }
 }
@@ -289,6 +289,91 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
 .bgnotes i{ position:absolute; display:block; background:center/contain no-repeat; }
 
 
+</style>
+
+<style id="dark-luxe">
+/* ===== Dark Luxe theme ===== */
+:root{
+  --gold:#c9a96e;
+  --gold-soft:rgba(201,169,110,.55);
+  --pill-bg:#c9a96e;
+  --pill-fg:#0e0d0b;
+}
+html{ color-scheme:dark; }
+::selection{ background:rgba(201,169,110,.35); color:#fff; }
+.grain{ mix-blend-mode:overlay; opacity:.10; }
+.bgimg{ mix-blend-mode:screen; opacity:.30; }
+.bgnotes{ opacity:.32; }
+.meter{ background:var(--gold); opacity:.9; }
+.links a::after{ background:var(--gold); }
+.links a.active{ color:var(--gold); }
+.kicker{ color:var(--gold); }
+.pill{
+  background:linear-gradient(135deg,#d8bd86 0%,#c9a96e 45%,#a8874f 100%);
+  border:1px solid rgba(255,235,200,.18);
+  box-shadow:0 10px 30px -12px rgba(201,169,110,.45), 0 1px 0 rgba(255,255,255,.25) inset;
+}
+.pill:hover, .pill:focus-visible{ background:linear-gradient(135deg,#e6cf9f 0%,#d4b47c 50%,#b8955a 100%); }
+.chip{ background:rgba(255,255,255,.03); }
+.chip:hover{ border-color:var(--gold); color:var(--gold); }
+.chip.on{ background:var(--gold); border-color:var(--gold); color:#0e0d0b; }
+.social a:hover{ background:var(--gold); border-color:var(--gold); color:#0e0d0b; }
+.block .badge{ background:rgba(14,13,11,.78); color:var(--gold); border:1px solid rgba(201,169,110,.35); }
+.block{ color:rgba(236,229,216,.7); }
+.arrow:hover, .more:hover{ border-color:var(--gold); }
+.foot-links a:hover{ color:var(--gold); }
+.search-form input{ caret-color:var(--gold); }
+.card p, .card3 h4{ color:#ece5d8; }
+/* 제품 타일: 은은한 스포트라이트 */
+.card .block, .block[style*="#1a1815"]{
+  background:radial-gradient(120% 90% at 50% 30%, #2a2621 0%, #1a1815 55%, #121110 100%) !important;
+}
+.pphoto{ filter:brightness(.86) contrast(1.05); }
+
+/* 상세 페이지 요소 */
+.size{ background:rgba(255,255,255,.03); }
+.size:hover{ border-color:var(--gold-soft); }
+.size.on{ background:rgba(201,169,110,.14); border-color:var(--gold); color:var(--gold); }
+.wish.on{ background:var(--gold); border-color:var(--gold); color:#0e0d0b; }
+.toast{ background:#1c1a17; color:#ece5d8; border:1px solid rgba(201,169,110,.35); }
+.badge-n{ background:var(--gold); color:#0e0d0b; }
+.nvis{ background:rgba(255,255,255,.06); }
+.story{ background:#241d18; }
+
+/* ===== Luxe cursor ===== */
+@media (hover:hover) and (pointer:fine){
+  html.has-luxe-cursor, html.has-luxe-cursor *{ cursor:none !important; }
+  html.has-luxe-cursor input, html.has-luxe-cursor textarea{ cursor:text !important; }
+}
+.lx-dot, .lx-ring{
+  position:fixed; left:0; top:0; z-index:2147483646; pointer-events:none;
+  border-radius:50%; opacity:0; transition:opacity .3s ease;
+}
+.lx-dot{
+  width:6px; height:6px; margin:-3px 0 0 -3px; background:var(--gold);
+  box-shadow:0 0 10px rgba(201,169,110,.8);
+}
+.lx-ring{
+  width:38px; height:38px; margin:-19px 0 0 -19px;
+  border:1px solid var(--gold-soft);
+  transition:opacity .3s ease, width .35s cubic-bezier(.22,.61,.36,1), height .35s cubic-bezier(.22,.61,.36,1),
+             margin .35s cubic-bezier(.22,.61,.36,1), background .35s ease, border-color .35s ease;
+  display:flex; align-items:center; justify-content:center;
+  font:500 9.5px/1 'Inter Tight',Helvetica,Arial,sans-serif; letter-spacing:.18em; color:#0e0d0b;
+}
+.lx-ring span{ opacity:0; transition:opacity .25s ease; }
+html.lx-on .lx-dot, html.lx-on .lx-ring{ opacity:1; }
+html.lx-hover .lx-ring{
+  width:64px; height:64px; margin:-32px 0 0 -32px;
+  background:rgba(201,169,110,.12); border-color:var(--gold);
+}
+html.lx-hover .lx-dot{ opacity:0; }
+html.lx-view .lx-ring{
+  width:84px; height:84px; margin:-42px 0 0 -42px;
+  background:rgba(201,169,110,.92); border-color:transparent;
+}
+html.lx-view .lx-ring span{ opacity:1; }
+html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
 </style>
 </head>
 <body class="sub-page" id="top">
@@ -364,14 +449,14 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
       <div class="kicker">About</div>
       <h1 class="page-title">About Us</h1>
     </section>
-    <div class="reveal"><div class="block hero-img" style="background:#a07f6a"><span>메인 이미지<br>(브랜드 스토리 분위기)</span><span class="cap">Since the first journey</span></div></div>
+    <div class="reveal"><div class="block hero-img" style="background:#332b25"><span>메인 이미지<br>(브랜드 스토리 분위기)</span><span class="cap">Since the first journey</span></div></div>
     
     <section class="lead reveal">
       <h2>The Memo Paris Story</h2>
       <div><p class="body">Memo Paris was born from a simple belief: that a scent can hold a place better than any photograph. Every fragrance we make is a memory of travel, bottled.</p><p class="body">We create slowly, with exceptional ingredients and a love of detail, for people who collect moments rather than things.</p></div>
     </section>
     <section class="row reveal" id="heritage">
-      <div class="block light" style="background:#c4ab98"><span>이미지<br>(역사 / 배경)</span></div>
+      <div class="block light" style="background:#2f2924"><span>이미지<br>(역사 / 배경)</span></div>
       <div class="txt">
         <div class="kicker">Heritage</div>
         <h3>Our Heritage</h3>
@@ -380,7 +465,7 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
       </div>
     </section>
     <section class="row rev reveal" id="perfumers">
-      <div class="block" style="background:#7d6556"><span>이미지<br>(조향사)</span></div>
+      <div class="block" style="background:#29221d"><span>이미지<br>(조향사)</span></div>
       <div class="txt">
         <div class="kicker">Perfumers</div>
         <h3>Our Perfumers</h3>
@@ -389,7 +474,7 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
       </div>
     </section>
     <section class="row reveal" id="stores">
-      <div class="block" style="background:#b39784"><span>이미지<br>(매장)</span></div>
+      <div class="block" style="background:#3a322b"><span>이미지<br>(매장)</span></div>
       <div class="txt">
         <div class="kicker">Boutiques</div>
         <h3>Store Locator</h3>
@@ -398,7 +483,7 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
       </div>
     </section>
     <section class="row rev reveal">
-      <div class="block light" style="background:#ddd0c4"><span>이미지<br>(온라인 서비스)</span></div>
+      <div class="block light" style="background:#23201c"><span>이미지<br>(온라인 서비스)</span></div>
       <div class="txt">
         <div class="kicker">Services</div>
         <h3>Online Benefits</h3>
@@ -407,7 +492,7 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
       </div>
     </section>
     <section class="row reveal" id="playlist">
-      <div class="block" style="background:#6f5a4e"><span>이미지<br>(플레이리스트)</span></div>
+      <div class="block" style="background:#241e1a"><span>이미지<br>(플레이리스트)</span></div>
       <div class="txt">
         <div class="kicker">Listen</div>
         <h3>Our Playlist</h3>
@@ -497,5 +582,42 @@ body.sub-page .site{ animation:pagein .9s var(--ease) both; }
 
 </script>
 
+
+<script id="luxe-cursor">
+(function(){
+  if (!window.matchMedia || !matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  var root = document.documentElement;
+  root.classList.add('has-luxe-cursor');
+  var dot = document.createElement('div'); dot.className = 'lx-dot';
+  var ring = document.createElement('div'); ring.className = 'lx-ring';
+  ring.innerHTML = '<span>VIEW</span>';
+  document.body.appendChild(ring); document.body.appendChild(dot);
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mx = innerWidth/2, my = innerHeight/2, rx = mx, ry = my;
+  addEventListener('mousemove', function(e){
+    mx = e.clientX; my = e.clientY;
+    dot.style.transform = 'translate3d(' + mx + 'px,' + my + 'px,0)';
+    root.classList.add('lx-on');
+  }, {passive:true});
+  document.addEventListener('mouseleave', function(){ root.classList.remove('lx-on'); });
+  addEventListener('mousedown', function(){ root.classList.add('lx-down'); });
+  addEventListener('mouseup', function(){ root.classList.remove('lx-down'); });
+  var VIEW = '.card, .card3, .split .block, a .pphoto, .zoom-box, [data-cursor="view"]';
+  var HOT = 'a, button, .chip, .pill, input[type="submit"], label, [role="button"]';
+  document.addEventListener('mouseover', function(e){
+    var t = e.target;
+    var v = t.closest && t.closest(VIEW);
+    var h = t.closest && t.closest(HOT);
+    root.classList.toggle('lx-view', !!v);
+    root.classList.toggle('lx-hover', !v && !!h);
+  });
+  (function loop(){
+    var k = reduce ? 1 : 0.16;
+    rx += (mx - rx) * k; ry += (my - ry) * k;
+    ring.style.transform = 'translate3d(' + rx + 'px,' + ry + 'px,0)';
+    requestAnimationFrame(loop);
+  })();
+})();
+</script>
 </body>
 </html>
