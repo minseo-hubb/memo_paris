@@ -423,6 +423,18 @@ html.lx-view .lx-ring{
 html.lx-view .lx-ring span{ opacity:1; }
 html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
 </style>
+
+<style id="photo-fill">
+/* 빈 자리에 넣은 사진: 글자가 사진 위에서도 잘 읽히도록 */
+.block.photo::after{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(to top, rgba(14,13,11,.62) 0%, rgba(14,13,11,0) 46%);
+}
+.block.photo .cap{ z-index:2; color:#f3ede2; }
+.cat .block.photo::after{ background:rgba(14,13,11,.42); }
+.cat .block.photo strong, .cat .block.photo .go{ position:relative; z-index:2; }
+.block.photo:hover .pphoto, a:hover .block.photo .pphoto{ transform:scale(1.04); }
+</style>
 </head>
 <body class="sub-page" id="top">
 
@@ -497,7 +509,7 @@ html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
       <div class="kicker">Shop</div>
       <h1 class="page-title">All Perfumes</h1>
     </section>
-    <div class="reveal"><div class="block hero-img" style="background:#362e28"><span>메인 이미지<br>(브랜드 이미지 / 분위기 연출)</span><span class="cap">The full collection</span></div></div>
+    <div class="reveal"><div class="block hero-img photo" style="background:#362e28"><img class="pphoto" src="assets/img/editorial.jpg" alt="Memo Paris bottles with illustrated boxes" loading="lazy" style="object-position:50% 58%"><span class="cap">The full collection</span></div></div>
     
     <div class="toolbar reveal">
       <div class="chips" role="group" aria-label="Fragrance family">
@@ -559,8 +571,8 @@ html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
     <p class="empty" id="empty" hidden>No fragrances match this filter yet.</p>
 
     <section class="section cats reveal">
-      <a class="cat" href="#home-body"><div class="block" style="background:#2f2722"><strong>HOME &amp; BODY</strong><span>(카테고리 이미지)</span><span class="go">→</span></div></a>
-      <a class="cat" href="#gifts"><div class="block" style="background:#3a322b"><strong>GIFTS &amp; SERVICES</strong><span>(카테고리 이미지)</span><span class="go">→</span></div></a>
+      <a class="cat" href="#home-body"><div class="block photo" style="background:#2f2722"><img class="pphoto" src="assets/img/body-lotions.jpg" alt="Memo Paris body lotions" loading="lazy" style="object-position:50% 50%"><strong>HOME &amp; BODY</strong><span class="go">→</span></div></a>
+      <a class="cat" href="#gifts"><div class="block photo" style="background:#3a322b"><img class="pphoto" src="assets/img/festive-gifts.jpg" alt="Memo Paris gift sets" loading="lazy" style="object-position:0% 50%"><strong>GIFTS &amp; SERVICES</strong><span class="go">→</span></div></a>
     </section>
 
     <footer class="site-foot">

@@ -375,6 +375,19 @@ html.lx-view .lx-ring{
 html.lx-view .lx-ring span{ opacity:1; }
 html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
 </style>
+
+<style id="photo-fill">
+.pphoto{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .9s var(--ease); }
+/* 빈 자리에 넣은 사진: 글자가 사진 위에서도 잘 읽히도록 */
+.block.photo::after{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(to top, rgba(14,13,11,.62) 0%, rgba(14,13,11,0) 46%);
+}
+.block.photo .cap{ z-index:2; color:#f3ede2; }
+.cat .block.photo::after{ background:rgba(14,13,11,.42); }
+.cat .block.photo strong, .cat .block.photo .go{ position:relative; z-index:2; }
+.block.photo:hover .pphoto, a:hover .block.photo .pphoto{ transform:scale(1.04); }
+</style>
 </head>
 <body class="sub-page" id="top">
 
@@ -449,14 +462,14 @@ html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
       <div class="kicker">About</div>
       <h1 class="page-title">About Us</h1>
     </section>
-    <div class="reveal"><div class="block hero-img" style="background:#332b25"><span>메인 이미지<br>(브랜드 스토리 분위기)</span><span class="cap">Since the first journey</span></div></div>
+    <div class="reveal"><div class="block hero-img photo" style="background:#332b25"><img class="pphoto" src="assets/img/destination.jpg" alt="Mountain meadow at sunset" loading="lazy" style="object-position:50% 50%"><span class="cap">Since the first journey</span></div></div>
     
     <section class="lead reveal">
       <h2>The Memo Paris Story</h2>
       <div><p class="body">Memo Paris was born from a simple belief: that a scent can hold a place better than any photograph. Every fragrance we make is a memory of travel, bottled.</p><p class="body">We create slowly, with exceptional ingredients and a love of detail, for people who collect moments rather than things.</p></div>
     </section>
     <section class="row reveal" id="heritage">
-      <div class="block light" style="background:#2f2924"><span>이미지<br>(역사 / 배경)</span></div>
+      <div class="block light photo" style="background:#2f2924"><img class="pphoto" src="assets/img/heritage.jpg" alt="Memo Paris boutique in Paris" loading="lazy" style="object-position:50% 50%"></div>
       <div class="txt">
         <div class="kicker">Heritage</div>
         <h3>Our Heritage</h3>
@@ -465,7 +478,7 @@ html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
       </div>
     </section>
     <section class="row rev reveal" id="perfumers">
-      <div class="block" style="background:#29221d"><span>이미지<br>(조향사)</span></div>
+      <div class="block photo" style="background:#29221d"><img class="pphoto" src="assets/img/perfumer.jpg" alt="Memo Paris perfumer" loading="lazy" style="object-position:50% 40%"></div>
       <div class="txt">
         <div class="kicker">Perfumers</div>
         <h3>Our Perfumers</h3>
@@ -474,7 +487,7 @@ html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
       </div>
     </section>
     <section class="row reveal" id="stores">
-      <div class="block" style="background:#3a322b"><span>이미지<br>(매장)</span></div>
+      <div class="block photo" style="background:#3a322b"><img class="pphoto" src="assets/img/store-front.jpg" alt="Memo Paris store front" loading="lazy" style="object-position:50% 50%"></div>
       <div class="txt">
         <div class="kicker">Boutiques</div>
         <h3>Store Locator</h3>

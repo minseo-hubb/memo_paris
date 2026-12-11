@@ -481,6 +481,18 @@ html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
 }
 .home .panel h1, .home .panel .sub, .home .panel .eyebrow{ text-shadow:0 2px 24px rgba(0,0,0,.45); }
 </style>
+
+<style id="photo-fill">
+/* 빈 자리에 넣은 사진: 글자가 사진 위에서도 잘 읽히도록 */
+.block.photo::after{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(to top, rgba(14,13,11,.62) 0%, rgba(14,13,11,0) 46%);
+}
+.block.photo .cap{ z-index:2; color:#f3ede2; }
+.cat .block.photo::after{ background:rgba(14,13,11,.42); }
+.cat .block.photo strong, .cat .block.photo .go{ position:relative; z-index:2; }
+.block.photo:hover .pphoto, a:hover .block.photo .pphoto{ transform:scale(1.04); }
+</style>
 </head>
 <body class="home" id="top">
 
@@ -572,16 +584,16 @@ html.lx-down .lx-ring{ width:28px; height:28px; margin:-14px 0 0 -14px; }
 
     <section class="intro" id="discover">
       <div class="logo-xl reveal">Memo<br>Paris</div>
-      <a class="reveal" href="shop.html" style="display:block;text-decoration:none"><div class="block hero-img" style="background:#362e28"><span>메인 이미지<br>(현재 주력으로 미는 향수)</span><span class="cap">The fragrance of the season</span></div></a>
+      <a class="reveal" href="shop.html" style="display:block;text-decoration:none"><div class="block hero-img photo" style="background:#362e28"><img class="pphoto" src="assets/img/collection.jpg" alt="The Memo Paris collection" loading="lazy" style="object-position:50% 40%"><span class="cap">The fragrance of the season</span></div></a>
     </section>
 
     <section class="section split reveal" id="collab">
-      <a class="block" href="art.html" style="background:#29221d"><span>콜라보 사진</span><span class="cap">Art meets fragrance</span></a>
-      <a class="block light" href="shop.html" style="background:#2c2722"><span>제품컷</span><span class="cap">The bottle</span></a>
+      <a class="block photo" href="art.html" style="background:#29221d"><img class="pphoto" src="assets/img/editorial.jpg" alt="Memo Paris bottles with illustrated boxes" loading="lazy" style="object-position:50% 45%"><span class="cap">Art meets fragrance</span></a>
+      <a class="block light photo" href="shop.html" style="background:#2c2722"><img class="pphoto" src="assets/img/inle-duo.jpg" alt="Inlé eau de parfum and body lotion" loading="lazy" style="object-position:50% 62%"><span class="cap">The bottle</span></a>
     </section>
 
     <section class="section brand" id="about">
-      <div class="reveal"><div class="block" style="background:#2f2722"><span>브랜드 이미지를<br>보여주는 사진</span></div></div>
+      <div class="reveal"><div class="block photo" style="background:#2f2722"><img class="pphoto" src="assets/img/memo-sign.jpg" alt="Memo Paris boutique sign" loading="lazy" style="object-position:50% 50%"></div></div>
       <div class="brand-copy reveal">
         <div class="kicker">Brand Philosophy</div>
         <h2>Travel, bottled as memory.</h2>
