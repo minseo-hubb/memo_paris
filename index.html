@@ -534,6 +534,13 @@ html.mc-view .mc-ring span{ opacity:1; }
 html.mc-view .mc-dot{ opacity:0; }
 html.mc-down .mc-ring{ width:26px; height:26px; margin:-13px 0 0 -13px; }
 </style>
+<style id="cursor-dot-only">
+/* 바깥 링 제거: 안쪽 점만 남김 */
+.mc-ring{ display:none !important; }
+.mc-dot{ transition:opacity .5s ease, width .35s ease, height .35s ease, margin .35s ease, background .3s ease; }
+html.mc-hot .mc-dot, html.mc-view .mc-dot{ opacity:1; width:9px; height:9px; margin:-4.5px 0 0 -4.5px; background:#c9a96e; }
+html.mc-down .mc-dot{ width:4px; height:4px; margin:-2px 0 0 -2px; }
+</style>
 </head>
 <body class="home" id="top">
 
